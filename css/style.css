@@ -1,0 +1,115 @@
+:root{
+	--main-bg-color:rgb(37, 230, 12);
+	--secondary-bg-color:cyan;
+}
+body{
+	background-color: cyan;
+	font-family: 'Times New Roman', Times, serif;
+	font-style: normal;
+}
+*{
+	margin:0;
+	box-sizing:border-box;
+}
+h1{
+		font-family:Verdana, Geneva, Tahoma, sans-serif
+		font-weight:bold;
+		font-style: italic;
+		color: rgb(78, 11, 155);
+}		
+h2{
+		font-family: 'Times New Roman', Times, serif;
+		font-style: normal;
+		color:magenta ;
+}
+header{
+		display:flex;
+		justify-content:space-between;
+		align-items:center;
+		background:#046e09;
+		color:#c3ec0a;
+		padding: 1rem;
+}
+nav ul {
+		display:flex;
+		list-style-type:none;
+		margin-right:20px;
+}
+nav ul li{
+		margin:0 5px;
+		border:2px;
+		padding:5px;
+}
+nav a{
+		text-decoration: none;
+		font-size: 1.5sem;
+		color: black;
+		background-color: white;
+}
+nav a:hover{
+		color: #333;
+		background-color: blue;
+		transition: all 5s ease-in-out;
+}
+nav item{
+	position:relative;
+}
+.dropdown{
+	display:none;
+	position:absolute;
+	top:10px;
+	background:#dfdbdb;
+}
+.nav-item:hover> .dropdown{
+	display:flex;
+	flex-direction:column;
+}
+.
+footer{
+	text-align:end;
+}
+#about{
+	background-image:url(../back.jpg) ;
+	color:--main-bg-color;
+	text-align: center;
+	padding: 20px;
+}
+.project-gallery{
+	display: flex;
+	flex-wrap: wrap;
+}
+.project-card{
+	min-width: 300px;
+	margin: 5px 30px;
+}
+body{
+	background:url(../back.jpg);
+}
+.spinner{
+	border:5px solid black;
+	border-top: 5px solid red;
+	border-radius:50%;
+	height: 50px;
+	width: 50px;
+	animation: spin 1s linear infinite;
+}
+@media screen and (max-width:600px){
+	nav ul{
+		display: flex;
+		flex-direction: column;
+	}
+}
+@keyframes spin{
+	0%{transform: rotate(0deg);
+	}
+	100%{
+		transform: rotate(360deg);
+	}
+}
+	
+
+
+	
+
+
+	
